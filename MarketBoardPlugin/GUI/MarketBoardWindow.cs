@@ -984,6 +984,23 @@ namespace MarketBoardPlugin.GUI
       return itemName;
     }
 
+    private static bool IsPublicWorld(World world)
+    {
+      if (world.IsPublic)
+      {
+        return true;
+      }
+
+      if (world.DataCenter.Value.Region == 8)
+      {
+        var internalName = world.InternalName.ExtractText();
+        return internalName.StartsWith("Tc", StringComparison.Ordinal)
+          && !internalName.StartsWith("TcTest", StringComparison.Ordinal);
+      }
+
+      return false;
+    }
+
     /// <summary>
     /// Update Categories and Items Dictionary based on current searchString.
     /// </summary>
@@ -1064,7 +1081,7 @@ namespace MarketBoardPlugin.GUI
 
         var currentDc = localPlayer.CurrentWorld.Value.DataCenter;
         var dcWorlds = this.plugin.DataManager.GetExcelSheet<World>()
-          .Where(w => w.DataCenter.RowId == currentDc.RowId && w.IsPublic)
+          .Where(w => w.DataCenter.RowId == currentDc.RowId && IsPublicWorld(w))
           .OrderBy(w => w.Name.ExtractText())
           .Select(w =>
           {
@@ -1084,6 +1101,7 @@ namespace MarketBoardPlugin.GUI
           2 => "North-America",
           3 => "Europe",
           4 => "Oceania",
+          8 => "繁中服",
           _ => string.Empty,
         };
 
