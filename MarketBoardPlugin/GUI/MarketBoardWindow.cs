@@ -683,7 +683,7 @@ namespace MarketBoardPlugin.GUI
 
                   if (this.selectedWorld == 0)
                   {
-                    retainerSB.Append(CultureInfo.CurrentCulture, $" @ {this.GetDcNameFromWorldName(listing.WorldName)}");
+                    retainerSB.Append(CultureInfo.CurrentCulture, $" @ {this.GetDcNameFromWorld(listing.WorldId, listing.WorldName)}");
                   }
                 }
                 else
@@ -1239,9 +1239,12 @@ namespace MarketBoardPlugin.GUI
         cancellationToken);
     }
 
-    private string GetDcNameFromWorldName(string worldName)
+    private string GetDcNameFromWorld(uint worldId, string worldName)
     {
-      var world = this.plugin.DataManager.GetExcelSheet<World>().FirstOrNull(w => w.Name.ExtractText() == worldName);
+      var worlds = this.plugin.DataManager.GetExcelSheet<World>();
+      var world = worldId > 0
+        ? worlds.GetRowOrDefault(worldId)
+        : worlds.FirstOrNull(w => w.DataCenter.RowId != 0 && w.Name.ExtractText() == worldName);
 
       if (world != null)
       {

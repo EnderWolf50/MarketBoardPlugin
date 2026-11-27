@@ -117,6 +117,12 @@ namespace MarketBoardPlugin.Models.Universalis
     public long Total { get; set; }
 
     /// <summary>
+    /// Gets or sets the ID of the world.
+    /// </summary>
+    [JsonPropertyName("worldID")]
+    public uint WorldId { get; set; }
+
+    /// <summary>
     /// Gets or sets the name of the world.
     /// </summary>
     [JsonPropertyName("worldName")]
