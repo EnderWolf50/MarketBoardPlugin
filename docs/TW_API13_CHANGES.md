@@ -13,6 +13,7 @@
 - `MarketBoardPlugin/GUI/MarketBoardWindow.cs`: add `IsPublicWorld(World)` so Taiwan Region 8 (`WorldDCGroupType` row `151`, `陸行鳥`) live `Tc*` worlds (`4028` `伊弗利特`, `4029` `迦樓羅`, `4030` `利維坦`, `4031` `鳳凰`, `4032` `奧汀`, `4033` `巴哈姆特`, `4034` `拉姆`, `4035` `泰坦`) are populated despite `World.IsPublic == false` in the Taiwan client's `World` sheet, while still excluding `TcTest1`–`TcTest3` (`4000`–`4002`) and internal test worlds (`4020`–`4024`). Without this, `worldList` omits all individual Taiwan worlds and leaves `selectedWorld = -1` under default config, causing `RefreshMarketData()` to throw `ArgumentOutOfRangeException`. Also map `WorldDCGroupType.Region` `8` to `"繁中服"` (matching Universalis `/api/v2/data-centers`) so Cross-DC requests succeed instead of hitting `https://universalis.app/api/v2//<itemId>` (HTTP 404). Behavior on all non-Taiwan regions is unchanged.
 - `MarketBoardPlugin/Models/Universalis/MarketDataListing.cs` and `MarketBoardPlugin/GUI/MarketBoardWindow.cs`: deserialize Universalis `worldID` onto `MarketDataListing.WorldId` and resolve Cross-DC listing data center names via `GetDcNameFromWorld(uint worldId, string worldName)` (looking up `World` by `RowId` first, falling back to `w.DataCenter.RowId != 0 && w.Name.ExtractText() == worldName`). In the Taiwan `World` sheet, unused row `1160` (`DataCenter = 0`, `Unknown`) shares the name `巴哈姆特` with live Taiwan world `4033` (`DataCenter = 151`, `陸行鳥`), so the upstream name-only lookup displayed `巴哈姆特 @ Unknown`.
 - `AGENTS.md` and `docs/TW_API13_CHANGES.md`: branch invariants and Taiwan API 13 maintenance record.
+- Added Traditional Chinese (Taiwan) interface localization in the three `GUI/MarketBoard*Window.cs` files and `MBPlugin.cs`. The project embeds a 60-entry `Localization/zh-TW.json` catalog, audited in `docs/zh-TW-inventory.tsv`, which `Loc.cs` uses when Dalamud reports `UiLanguage == "tw"` and falls back to English for other languages. The manifest `Description` and `Punchline` are hard-coded in Traditional Chinese.
 
 ## Build and package
 
@@ -51,6 +52,7 @@ Pending in the Taiwan client:
 - Verify Traditional Chinese item and world names render properly with the custom NNBSP merged font handle.
 - Verify context menu "Search in Market Board" on `GrandCompanySupplyList` (which uses a hard-coded offset `AgentGrandCompanySupply + 0x54` not mapped in `FFXIVClientStructs`; `AgentGatheringNote + 0xA0` matches `ContextMenuItemId` in the Taiwan API 13 `FFXIVClientStructs`).
 - Verify hovered-item watch, shopping list, favorites, history, and charts tabs in game.
+- With Dalamud language set to `tw`, open `/pmb` and verify the market, settings and shopping list content, charts, context menu, and command help appear in Traditional Chinese. Switch Dalamud to English and verify those strings display in English.
 
 ## Rebase policy
 

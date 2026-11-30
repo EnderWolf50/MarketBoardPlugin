@@ -35,6 +35,7 @@
   <ItemGroup>
     <Content Remove="Resources/NotoSans-Medium-NNBSP.otf" />
     <EmbeddedResource Include="Resources/NotoSans-Medium-NNBSP.otf" />
+    <EmbeddedResource Include="Localization/zh-TW.json" />
   </ItemGroup>
 
   <ItemGroup>

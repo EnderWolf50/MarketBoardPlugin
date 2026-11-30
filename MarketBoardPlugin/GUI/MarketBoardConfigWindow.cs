@@ -33,25 +33,25 @@ namespace MarketBoardPlugin
     /// <inheritdoc/>
     public override void Draw()
     {
-      this.Checkbox("Context menu integration", "Toggles whether context menu integration is enabled", this.Plugin.Config.ContextMenuIntegration, (v) => this.Plugin.Config.ContextMenuIntegration = v);
+      this.Checkbox(Loc.T("Context menu integration"), Loc.T("Toggles whether context menu integration is enabled"), this.Plugin.Config.ContextMenuIntegration, (v) => this.Plugin.Config.ContextMenuIntegration = v);
 
-      this.Checkbox("Gil Icon Shown", "Toggles whether the Gil icon is shown", this.Plugin.Config.PriceIconShown, (v) => this.Plugin.Config.PriceIconShown = v);
+      this.Checkbox(Loc.T("Gil Icon Shown"), Loc.T("Toggles whether the Gil icon is shown"), this.Plugin.Config.PriceIconShown, (v) => this.Plugin.Config.PriceIconShown = v);
 
-      this.Checkbox("No Gil Sales Tax", "Toggles whether the Gil Sales Tax is included", this.Plugin.Config.NoGilSalesTax, (v) =>
+      this.Checkbox(Loc.T("No Gil Sales Tax"), Loc.T("Toggles whether the Gil Sales Tax is included"), this.Plugin.Config.NoGilSalesTax, (v) =>
       {
         this.Plugin.Config.NoGilSalesTax = v;
         this.Plugin.PluginInterface.SavePluginConfig(this.Plugin.Config);
         this.Plugin.ResetMarketData();
       });
 
-      this.Checkbox("Disable Recent History", "Toggles whether the recent history is disabled", this.Plugin.Config.RecentHistoryDisabled, (v) => this.Plugin.Config.RecentHistoryDisabled = v);
+      this.Checkbox(Loc.T("Disable Recent History"), Loc.T("Toggles whether the recent history is disabled"), this.Plugin.Config.RecentHistoryDisabled, (v) => this.Plugin.Config.RecentHistoryDisabled = v);
 
-      this.Checkbox("Watch for hovered item", "Automatically select the item hovered in any of the in-game inventory window after 1 second.", this.Plugin.Config.WatchForHovered, (v) => this.Plugin.Config.WatchForHovered = v);
+      this.Checkbox(Loc.T("Watch for hovered item"), Loc.T("Automatically select the item hovered in any of the in-game inventory window after 1 second."), this.Plugin.Config.WatchForHovered, (v) => this.Plugin.Config.WatchForHovered = v);
 
-      this.Checkbox("Hide Ko-Fi button", "Toggles whether the Ko-Fi button should be hidden", this.Plugin.Config.KofiHidden, (v) => this.Plugin.Config.KofiHidden = v);
+      this.Checkbox(Loc.T("Hide Ko-Fi button"), Loc.T("Toggles whether the Ko-Fi button should be hidden"), this.Plugin.Config.KofiHidden, (v) => this.Plugin.Config.KofiHidden = v);
 
       var itemRefreshTimeout = this.Plugin.Config.ItemRefreshTimeout;
-      ImGui.Text("Item buffer Timeout (ms) :");
+      ImGui.Text(Loc.T("Item buffer Timeout (ms) :"));
       ImGui.InputInt("###refreshTimeout", ref itemRefreshTimeout);
       if (this.Plugin.Config.ItemRefreshTimeout != itemRefreshTimeout)
       {
@@ -60,7 +60,7 @@ namespace MarketBoardPlugin
       }
 
       var listingCount = this.Plugin.Config.ListingCount;
-      ImGui.Text("Listing count :");
+      ImGui.Text(Loc.T("Listing count :"));
       ImGui.InputInt("###listingCount", ref listingCount);
       if (this.Plugin.Config.ListingCount != listingCount)
       {
@@ -69,7 +69,7 @@ namespace MarketBoardPlugin
       }
 
       var historyCount = this.Plugin.Config.HistoryCount;
-      ImGui.Text("History count :");
+      ImGui.Text(Loc.T("History count :"));
       ImGui.InputInt("###historyCount", ref historyCount);
       if (this.Plugin.Config.HistoryCount != historyCount)
       {

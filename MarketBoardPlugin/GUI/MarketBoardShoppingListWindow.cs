@@ -50,13 +50,13 @@ namespace MarketBoardPlugin
     public override void Draw()
     {
       ImGui.Columns(4, "recentHistoryColumns");
-      ImGui.Text("Name");
+      ImGui.Text(Loc.T("Name"));
       ImGui.NextColumn();
-      ImGui.Text("Price");
+      ImGui.Text(Loc.T("Price"));
       ImGui.NextColumn();
-      ImGui.Text("World");
+      ImGui.Text(Loc.T("World"));
       ImGui.NextColumn();
-      ImGui.Text("Action");
+      ImGui.Text(Loc.T("Action"));
       ImGui.NextColumn();
       ImGui.Separator();
 

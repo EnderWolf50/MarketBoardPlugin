@@ -35,6 +35,8 @@ namespace MarketBoardPlugin
 
     private readonly MarketBoardShoppingListWindow marketBoardShoppingListWindow;
 
+    private readonly IDalamudPluginInterface.LanguageChangedDelegate refreshCommandHelp;
+
     /// <summary>
     /// Gets the window system.
     /// </summary>
@@ -67,6 +69,7 @@ namespace MarketBoardPlugin
       IContextMenu contextMenu)
     {
       this.PluginInterface = pluginInterface;
+      Loc.Init(this.PluginInterface);
       this.DataManager = dataManager;
       this.CommandManager = commandManager;
       this.Framework = framework;
@@ -89,10 +92,11 @@ namespace MarketBoardPlugin
       this.windowSystem.AddWindow(this.marketBoardShoppingListWindow);
 
       // Set up command handlers
-      this.CommandManager.AddHandler("/pmb", new CommandInfo(this.OnOpenMarketBoardCommand)
-      {
-        HelpMessage = "Open the market board window.",
-      });
+      var commandInfo = new CommandInfo(this.OnOpenMarketBoardCommand);
+      this.refreshCommandHelp = _ => commandInfo.HelpMessage = Loc.T("Open the market board window.");
+      this.refreshCommandHelp(this.PluginInterface.UiLanguage);
+      this.CommandManager.AddHandler("/pmb", commandInfo);
+      this.PluginInterface.LanguageChanged += this.refreshCommandHelp;
 
       this.PluginInterface.UiBuilder.Draw += this.DrawUi;
       this.PluginInterface.UiBuilder.OpenConfigUi += this.OpenConfigUi;
@@ -233,9 +237,11 @@ namespace MarketBoardPlugin
 
         // Remove command handlers
         this.CommandManager.RemoveHandler("/pmb");
+        this.PluginInterface.LanguageChanged -= this.refreshCommandHelp;
 
         // Remove context menu handler
         this.ContextMenu.OnMenuOpened -= this.OnContextMenuOpened;
+        Loc.Dispose();
       }
 
       this.isDisposed = true;
@@ -281,7 +287,7 @@ namespace MarketBoardPlugin
 
       args.AddMenuItem(new MenuItem
       {
-        Name = "Search in Market Board",
+        Name = Loc.T("Search in Market Board"),
         OnClicked = this.GetMenuItemClickedHandler(itemId),
         Prefix = SeIconChar.BoxedLetterM,
         PrefixColor = 48,
