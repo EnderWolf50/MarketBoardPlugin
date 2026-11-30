@@ -83,7 +83,7 @@ a7273a148c	MarketBoardPlugin/GUI/MarketBoardWindow.cs	558	internal-id	-
 ac2b883500	MarketBoardPlugin/GUI/MarketBoardWindow.cs	585	translate	P1	\nLast Fetch : {0:G}	!Fetch=領出#Addon:6515:0	\n上次擷取：{0:G}	
 0fd6aff629	MarketBoardPlugin/GUI/MarketBoardWindow.cs	593	translate	P1	Fetching data from Universalis...		正在從 Universalis 擷取資料……	
 80d68b047b	MarketBoardPlugin/GUI/MarketBoardWindow.cs	599	internal-id	-	tabBar			
-8f495660ee	MarketBoardPlugin/GUI/MarketBoardWindow.cs	601	translate	P1	Market Data	Market=市場#Addon:6556:0	市場資料	
+acf058f0fd	MarketBoardPlugin/GUI/MarketBoardWindow.cs	601	translate	P1	Market Data	Market=市場#Addon:6556:0	市場資料	
 925d634289	MarketBoardPlugin/GUI/MarketBoardWindow.cs	606	translate	P1	Current listings (Includes 5%% GST)	Items for Sale=商品列表#Addon:6955:0;Tax=間接稅#Addon:936:0	目前的商品列表（含 5%% 間接稅）	
 4031735c8e	MarketBoardPlugin/GUI/MarketBoardWindow.cs	609	internal-id	-	currentListings			
 6db43523b0	MarketBoardPlugin/GUI/MarketBoardWindow.cs	610	internal-id	-	currentListingsColumns			
@@ -119,7 +119,7 @@ c732e3cc10	MarketBoardPlugin/GUI/MarketBoardWindow.cs	750	preserve	-	C
 8ec4664990	MarketBoardPlugin/GUI/MarketBoardWindow.cs	766	preserve	-	N0			
 6014b81dec	MarketBoardPlugin/GUI/MarketBoardWindow.cs	770	preserve	-	{0:G}			
 297557b79a	MarketBoardPlugin/GUI/MarketBoardWindow.cs	773	preserve	-	{0} {1} {2}			
-bd3f1feb33	MarketBoardPlugin/GUI/MarketBoardWindow.cs	786	translate	P1	Charts		圖表	
+956d16e3cf	MarketBoardPlugin/GUI/MarketBoardWindow.cs	786	translate	P1	Charts		圖表	
 6c749a1cca	MarketBoardPlugin/GUI/MarketBoardWindow.cs	795	translate	P1	Price variations (per unit)	Price=單價#Addon:1972:0	價格變動（單價）	
 70706eb381	MarketBoardPlugin/GUI/MarketBoardWindow.cs	798	internal-id	-	##pricePlot			
 36b99e014d	MarketBoardPlugin/GUI/MarketBoardWindow.cs	813	translate	P1	Price	Price=單價#Addon:1972:0	單價	
@@ -143,7 +143,7 @@ baa71c2511	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1091	game-data	-	 {0}
 21b5c59b66	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1100	external-schema	-	North-America	!North=北#Addon:12297:0		Universalis region key.
 33c61b82fa	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1101	external-schema	-	Europe			
 0adb9c9d46	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1102	external-schema	-	Oceania			
-1629b5dde9	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1103	external-schema	-	\u7e41\u4e2d\u670d			Existing Universalis region key 繁中服. The en field uses Unicode escapes because lint.py rejects CJK in untranslated rows.
+1629b5dde9	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1103	external-schema	-	繁中服			Existing Universalis region key 繁中服. The en field uses Unicode escapes because lint.py rejects CJK in untranslated rows.
 4232eb6fd0	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1108	preserve	-	Cross-DC {0}	!Cross=十字快速鍵#Addon:7742:0		Cross-data-center mode name.
 1b750abccc	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1109	preserve	-	Cross-World {0}	!Cross=十字快速鍵#Addon:7742:0;!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0		Cross-world mode name.
 c26caf48f4	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1175	log	-	Cancelling previous refresh task.			
