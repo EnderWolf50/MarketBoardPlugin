@@ -20,7 +20,7 @@ namespace MarketBoardPlugin
     /// </summary>
     /// <param name="plugin">The <see cref="MBPlugin"/>.</param>
     public MarketBoardConfigWindow(MBPlugin plugin)
-      : base("Market Board Config")
+      : base(Loc.T("Market Board Config###Market Board Config"))
     {
       this.Flags = ImGuiWindowFlags.NoScrollbar | ImGuiWindowFlags.NoResize;
       this.Size = new Vector2(0, 0);

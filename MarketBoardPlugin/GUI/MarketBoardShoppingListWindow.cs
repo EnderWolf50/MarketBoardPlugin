@@ -24,7 +24,7 @@ namespace MarketBoardPlugin
     /// </summary>
     /// <param name="plugin">The <see cref="MBPlugin"/>.</param>
     public MarketBoardShoppingListWindow(MBPlugin plugin)
-      : base("Market Board Shopping List")
+      : base(Loc.T("Market Board Shopping List###Market Board Shopping List"))
     {
       this.Plugin = plugin ?? throw new ArgumentNullException(nameof(plugin));
 

@@ -1,5 +1,5 @@
 id	file	line	state	priority	en	terms	zh	note
-34ae2d345b	MarketBoardPlugin/GUI/MarketBoardConfigWindow.cs	23	preserve	-	Market Board Config	Market Board=市場佈告板#PlaceName:1281:0		
+34ae2d345b	MarketBoardPlugin/GUI/MarketBoardConfigWindow.cs	23	translate	P0	Market Board Config	!Market Board=市場佈告板#PlaceName:1281:0	Market Board 設定	
 6f5ed460e5	MarketBoardPlugin/GUI/MarketBoardConfigWindow.cs	36	translate	P1	Context menu integration	!Subcommands=子選單#Addon:435:0	右鍵選單整合	
 e2dc07b2eb	MarketBoardPlugin/GUI/MarketBoardConfigWindow.cs	36	translate	P1	Toggles whether context menu integration is enabled	!Subcommands=子選單#Addon:435:0	切換是否啟用右鍵選單整合	
 77f7233fe5	MarketBoardPlugin/GUI/MarketBoardConfigWindow.cs	38	translate	P1	Gil Icon Shown	!Gil=費用#Addon:6871:0;Gil=Gil#Item:1:0	顯示 Gil 圖示	
@@ -18,7 +18,7 @@ d75a7324e8	MarketBoardPlugin/GUI/MarketBoardConfigWindow.cs	63	translate	P1	List
 27875652c1	MarketBoardPlugin/GUI/MarketBoardConfigWindow.cs	64	internal-id	-				
 7be1236544	MarketBoardPlugin/GUI/MarketBoardConfigWindow.cs	72	translate	P1	History count :	!History=履歷#Addon:466:0;!History=歷史記錄#Addon:1165:0;!History=顯示履歷#Addon:1961:0;!History=通知#Addon:4515:0;!History=話題記錄#Addon:7155:0;!History=常用列表#Addon:8487:0;!History=列表#Addon:13299:0;History=交易履歷#Addon:1970:0	交易履歷筆數：	
 d9ffa0bf54	MarketBoardPlugin/GUI/MarketBoardConfigWindow.cs	73	internal-id	-				
-3eb6a6d8c4	MarketBoardPlugin/GUI/MarketBoardShoppingListWindow.cs	27	preserve	-	Market Board Shopping List	Market Board=市場佈告板#PlaceName:1281:0		
+3eb6a6d8c4	MarketBoardPlugin/GUI/MarketBoardShoppingListWindow.cs	27	translate	P0	Market Board Shopping List	!Market Board=市場佈告板#PlaceName:1281:0	Market Board 購物清單	
 44a11fff93	MarketBoardPlugin/GUI/MarketBoardShoppingListWindow.cs	52	internal-id	-	recentHistoryColumns			
 55d933f126	MarketBoardPlugin/GUI/MarketBoardShoppingListWindow.cs	53	translate	P1	Name	Item Name=道具名#Addon:3635:0	道具名	
 5da763d7e1	MarketBoardPlugin/GUI/MarketBoardShoppingListWindow.cs	55	translate	P1	Price	Price=單價#Addon:1972:0	單價	
@@ -84,7 +84,7 @@ ac2b883500	MarketBoardPlugin/GUI/MarketBoardWindow.cs	585	translate	P1	\nLast Fe
 0fd6aff629	MarketBoardPlugin/GUI/MarketBoardWindow.cs	593	translate	P1	Fetching data from Universalis...		正在從 Universalis 擷取資料……	
 80d68b047b	MarketBoardPlugin/GUI/MarketBoardWindow.cs	599	internal-id	-	tabBar			
 acf058f0fd	MarketBoardPlugin/GUI/MarketBoardWindow.cs	601	translate	P1	Market Data	Market=市場#Addon:6556:0	市場資料	
-925d634289	MarketBoardPlugin/GUI/MarketBoardWindow.cs	606	translate	P1	Current listings (Includes 5%% GST)	Items for Sale=商品列表#Addon:6955:0;Tax=間接稅#Addon:936:0	目前的商品列表（含 5%% 間接稅）	
+925d634289	MarketBoardPlugin/GUI/MarketBoardWindow.cs	606	translate	P1	Current listings (Includes 5%% GST)	Items for Sale=商品列表#Addon:6955:0;Tax=間接稅#Addon:936:0	目前的商品列表（含 5% 間接稅）	
 4031735c8e	MarketBoardPlugin/GUI/MarketBoardWindow.cs	609	internal-id	-	currentListings			
 6db43523b0	MarketBoardPlugin/GUI/MarketBoardWindow.cs	610	internal-id	-	currentListingsColumns			
 8d48ce2c59	MarketBoardPlugin/GUI/MarketBoardWindow.cs	619	translate	P1	HQ	!HQ=優質率#Addon:217:0;HQ=優質#Addon:1955:0	優質	
