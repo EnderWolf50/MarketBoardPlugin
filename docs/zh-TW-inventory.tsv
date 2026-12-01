@@ -22,7 +22,7 @@ d9ffa0bf54	MarketBoardPlugin/GUI/MarketBoardConfigWindow.cs	73	internal-id	-
 44a11fff93	MarketBoardPlugin/GUI/MarketBoardShoppingListWindow.cs	52	internal-id	-	recentHistoryColumns			
 55d933f126	MarketBoardPlugin/GUI/MarketBoardShoppingListWindow.cs	53	translate	P1	Name	Item Name=道具名#Addon:3635:0	道具名	
 5da763d7e1	MarketBoardPlugin/GUI/MarketBoardShoppingListWindow.cs	55	translate	P1	Price	Price=單價#Addon:1972:0	單價	
-aa7d26fe02	MarketBoardPlugin/GUI/MarketBoardShoppingListWindow.cs	57	translate	P1	World	!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World名#Addon:15833:0;World=World#Addon:13634:0	World	
+aa7d26fe02	MarketBoardPlugin/GUI/MarketBoardShoppingListWindow.cs	57	translate	P1	World	World=伺服器#glossary	伺服器	
 d054c49963	MarketBoardPlugin/GUI/MarketBoardShoppingListWindow.cs	59	translate	P1	Action		操作	
 10e9df944f	MarketBoardPlugin/GUI/MarketBoardShoppingListWindow.cs	72	preserve	-	C			
 9792a2dc23	MarketBoardPlugin/GUI/MarketBoardShoppingListWindow.cs	76	preserve	-	N0			
@@ -79,76 +79,81 @@ c1121203be	MarketBoardPlugin/GUI/MarketBoardWindow.cs	512	translate	P1	Settings 
 826c05341e	MarketBoardPlugin/GUI/MarketBoardWindow.cs	515	preserve	-	{0}			
 dcf4b6af84	MarketBoardPlugin/GUI/MarketBoardWindow.cs	526	internal-id	-	tabColumn			
 a7273a148c	MarketBoardPlugin/GUI/MarketBoardWindow.cs	558	internal-id	-				
-3576ae8726	MarketBoardPlugin/GUI/MarketBoardWindow.cs	584	translate	P1	Last update: {0:G}		上次更新：{0:G}	
-ac2b883500	MarketBoardPlugin/GUI/MarketBoardWindow.cs	585	translate	P1	\nLast Fetch : {0:G}	!Fetch=領出#Addon:6515:0	\n上次擷取：{0:G}	
-0fd6aff629	MarketBoardPlugin/GUI/MarketBoardWindow.cs	593	translate	P1	Fetching data from Universalis...		正在從 Universalis 擷取資料……	
-80d68b047b	MarketBoardPlugin/GUI/MarketBoardWindow.cs	599	internal-id	-	tabBar			
-acf058f0fd	MarketBoardPlugin/GUI/MarketBoardWindow.cs	601	translate	P1	Market Data	Market=市場#Addon:6556:0	市場資料	
-925d634289	MarketBoardPlugin/GUI/MarketBoardWindow.cs	606	translate	P1	Current listings (Includes 5%% GST)	Items for Sale=商品列表#Addon:6955:0;Tax=間接稅#Addon:936:0	目前的商品列表（含 5% 間接稅）	
-4031735c8e	MarketBoardPlugin/GUI/MarketBoardWindow.cs	609	internal-id	-	currentListings			
-6db43523b0	MarketBoardPlugin/GUI/MarketBoardWindow.cs	610	internal-id	-	currentListingsColumns			
-8d48ce2c59	MarketBoardPlugin/GUI/MarketBoardWindow.cs	619	translate	P1	HQ	!HQ=優質率#Addon:217:0;HQ=優質#Addon:1955:0	優質	
-15b418fec8	MarketBoardPlugin/GUI/MarketBoardWindow.cs	621	translate	P1	Price	Price=單價#Addon:1972:0	單價	
-db3d8aa20b	MarketBoardPlugin/GUI/MarketBoardWindow.cs	623	translate	P1	Qty	Qty.=數量#Addon:1954:0	數量	
-979b36559e	MarketBoardPlugin/GUI/MarketBoardWindow.cs	625	translate	P1	Total	Total=總計價格#Addon:1953:0	總計價格	
-356042c1e1	MarketBoardPlugin/GUI/MarketBoardWindow.cs	627	translate	P1	Retainer	!Retainer=僱員#Addon:532:0;!Retainer=展示管理僱員#Addon:6984:0;Retainer=僱員名#Addon:1956:0	僱員名	
-1e00eadb10	MarketBoardPlugin/GUI/MarketBoardWindow.cs	640	preserve	-	{0}			
-2160302ffd	MarketBoardPlugin/GUI/MarketBoardWindow.cs	653	preserve	-	C			
-0d71be326b	MarketBoardPlugin/GUI/MarketBoardWindow.cs	657	preserve	-	N0			
-f455f60fa3	MarketBoardPlugin/GUI/MarketBoardWindow.cs	661	preserve	-	{0:			Quantity format {0:##,###}. inventory.py interprets ## in the format as an ImGui ID separator.
-8ae72140d9	MarketBoardPlugin/GUI/MarketBoardWindow.cs	668	preserve	-	C			
-7cedef4fcb	MarketBoardPlugin/GUI/MarketBoardWindow.cs	672	preserve	-	N0			
-1e567fa020	MarketBoardPlugin/GUI/MarketBoardWindow.cs	677	preserve	-	{0} {1}			
-7405036b42	MarketBoardPlugin/GUI/MarketBoardWindow.cs	681	preserve	-	 {0}			
-03c2899e1a	MarketBoardPlugin/GUI/MarketBoardWindow.cs	685	preserve	-	 @ {0}			
-e03e215acb	MarketBoardPlugin/GUI/MarketBoardWindow.cs	690	preserve	-	 {0}			
-a09695b55c	MarketBoardPlugin/GUI/MarketBoardWindow.cs	705	translate	P1	Recent history	History=交易履歷#Addon:1970:0	近期交易履歷	
-43c5cdf962	MarketBoardPlugin/GUI/MarketBoardWindow.cs	708	internal-id	-	recentHistory			
-22407f01b7	MarketBoardPlugin/GUI/MarketBoardWindow.cs	709	internal-id	-	recentHistoryColumns			
-06e38bedb2	MarketBoardPlugin/GUI/MarketBoardWindow.cs	718	translate	P1	HQ	!HQ=優質率#Addon:217:0;HQ=優質#Addon:1955:0	優質	
-44653cd328	MarketBoardPlugin/GUI/MarketBoardWindow.cs	720	translate	P1	Price	Price=單價#Addon:1972:0	單價	
-7a7a5291b8	MarketBoardPlugin/GUI/MarketBoardWindow.cs	722	translate	P1	Qty	Qty.=數量#Addon:1954:0	數量	
-168fe22ff6	MarketBoardPlugin/GUI/MarketBoardWindow.cs	724	translate	P1	Total	Total=總計價格#Addon:1953:0	總計價格	
-7a7924cf4e	MarketBoardPlugin/GUI/MarketBoardWindow.cs	726	translate	P1	Date	Date=交易時間#Addon:1976:0	交易時間	
-c38a81c6be	MarketBoardPlugin/GUI/MarketBoardWindow.cs	728	translate	P1	Buyer	Buyer=購買人#Addon:1975:0	購買人	
-9408c1b58a	MarketBoardPlugin/GUI/MarketBoardWindow.cs	740	preserve	-	{0}			
-c732e3cc10	MarketBoardPlugin/GUI/MarketBoardWindow.cs	750	preserve	-	C			
-6f1c97c1c2	MarketBoardPlugin/GUI/MarketBoardWindow.cs	754	preserve	-	N0			
-956b68ef5d	MarketBoardPlugin/GUI/MarketBoardWindow.cs	758	preserve	-	{0:			Quantity format {0:##,###}. inventory.py interprets ## in the format as an ImGui ID separator.
-9a5e5e3ca1	MarketBoardPlugin/GUI/MarketBoardWindow.cs	762	preserve	-	C			
-8ec4664990	MarketBoardPlugin/GUI/MarketBoardWindow.cs	766	preserve	-	N0			
-6014b81dec	MarketBoardPlugin/GUI/MarketBoardWindow.cs	770	preserve	-	{0:G}			
-297557b79a	MarketBoardPlugin/GUI/MarketBoardWindow.cs	773	preserve	-	{0} {1} {2}			
-956d16e3cf	MarketBoardPlugin/GUI/MarketBoardWindow.cs	786	translate	P1	Charts		圖表	
-6c749a1cca	MarketBoardPlugin/GUI/MarketBoardWindow.cs	795	translate	P1	Price variations (per unit)	Price=單價#Addon:1972:0	價格變動（單價）	
-70706eb381	MarketBoardPlugin/GUI/MarketBoardWindow.cs	798	internal-id	-	##pricePlot			
-36b99e014d	MarketBoardPlugin/GUI/MarketBoardWindow.cs	813	translate	P1	Price	Price=單價#Addon:1972:0	單價	
-64caa6e5fb	MarketBoardPlugin/GUI/MarketBoardWindow.cs	820	translate	P1	Traded volumes		交易量	
-0550da8316	MarketBoardPlugin/GUI/MarketBoardWindow.cs	823	internal-id	-	##qtyPlot			
-fd54bd9d0c	MarketBoardPlugin/GUI/MarketBoardWindow.cs	837	translate	P1	Quantities	Qty.=數量#Addon:1954:0	數量	
-eec14587b5	MarketBoardPlugin/GUI/MarketBoardWindow.cs	859	translate	P1	Data provided by Universalis		資料由 Universalis 提供	
-6ed85fae8b	MarketBoardPlugin/GUI/MarketBoardWindow.cs	861	preserve	-	https://universalis.app			
-fede83de98	MarketBoardPlugin/GUI/MarketBoardWindow.cs	864	preserve	-	/market/{0}			
-caa04171a7	MarketBoardPlugin/GUI/MarketBoardWindow.cs	880	translate	P1	Universalis API seems down		Universalis API 似乎無法使用	
-4fc2cb5ba9	MarketBoardPlugin/GUI/MarketBoardWindow.cs	882	preserve	-	https://status.universalis.app			
-da4b0f1720	MarketBoardPlugin/GUI/MarketBoardWindow.cs	892	translate	P1	Support on Ko-fi	!Support=服務#Addon:1133:0	在 Ko-fi 上贊助	
-cdbe630d81	MarketBoardPlugin/GUI/MarketBoardWindow.cs	900	preserve	-	https://ko-fi.com/fmauneko			
-5f01775653	MarketBoardPlugin/GUI/MarketBoardWindow.cs	961	parser	-	[0-9]+			
-229916227a	MarketBoardPlugin/GUI/MarketBoardWindow.cs	966	parser	-	^[IVX]+$			
-b79c4833f0	MarketBoardPlugin/GUI/MarketBoardWindow.cs	996	parser	-	Tc			
-45d259b52d	MarketBoardPlugin/GUI/MarketBoardWindow.cs	997	parser	-	TcTest			
-884df727c5	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1066	log	-	Error loading category list.			
-baa71c2511	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1091	game-data	-	 {0}			
-606fc1e7d2	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1099	external-schema	-	Japan			
-21b5c59b66	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1100	external-schema	-	North-America	!North=北#Addon:12297:0		Universalis region key.
-33c61b82fa	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1101	external-schema	-	Europe			
-0adb9c9d46	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1102	external-schema	-	Oceania			
-1629b5dde9	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1103	external-schema	-	繁中服			Existing Universalis region key 繁中服. The en field uses Unicode escapes because lint.py rejects CJK in untranslated rows.
-4232eb6fd0	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1108	preserve	-	Cross-DC {0}	!Cross=十字快速鍵#Addon:7742:0		Cross-data-center mode name.
-1b750abccc	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1109	preserve	-	Cross-World {0}	!Cross=十字快速鍵#Addon:7742:0;!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0		Cross-world mode name.
-c26caf48f4	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1175	log	-	Cancelling previous refresh task.			
-1978990d5b	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1209	log	-	Failed to fetch market data for item {0} from Universalis.			
-5e2e929e3f	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1213	log	-	Inner exception			
+f30e422153	MarketBoardPlugin/GUI/MarketBoardWindow.cs	564	preserve	-	{0}###{1}			
+3576ae8726	MarketBoardPlugin/GUI/MarketBoardWindow.cs	586	translate	P1	Last update: {0:G}		上次更新：{0:G}	
+ac2b883500	MarketBoardPlugin/GUI/MarketBoardWindow.cs	587	translate	P1	\nLast Fetch : {0:G}	!Fetch=領出#Addon:6515:0	\n上次擷取：{0:G}	
+0fd6aff629	MarketBoardPlugin/GUI/MarketBoardWindow.cs	595	translate	P1	Fetching data from Universalis...		正在從 Universalis 擷取資料……	
+80d68b047b	MarketBoardPlugin/GUI/MarketBoardWindow.cs	601	internal-id	-	tabBar			
+acf058f0fd	MarketBoardPlugin/GUI/MarketBoardWindow.cs	603	translate	P1	Market Data	Market=市場#Addon:6556:0	市場資料	
+925d634289	MarketBoardPlugin/GUI/MarketBoardWindow.cs	608	translate	P1	Current listings (Includes 5%% GST)	Items for Sale=商品列表#Addon:6955:0;Tax=間接稅#Addon:936:0	目前的商品列表（含 5% 間接稅）	
+4031735c8e	MarketBoardPlugin/GUI/MarketBoardWindow.cs	611	internal-id	-	currentListings			
+6db43523b0	MarketBoardPlugin/GUI/MarketBoardWindow.cs	612	internal-id	-	currentListingsColumns			
+8d48ce2c59	MarketBoardPlugin/GUI/MarketBoardWindow.cs	621	translate	P1	HQ	!HQ=優質率#Addon:217:0;HQ=優質#Addon:1955:0	優質	
+15b418fec8	MarketBoardPlugin/GUI/MarketBoardWindow.cs	623	translate	P1	Price	Price=單價#Addon:1972:0	單價	
+db3d8aa20b	MarketBoardPlugin/GUI/MarketBoardWindow.cs	625	translate	P1	Qty	Qty.=數量#Addon:1954:0	數量	
+979b36559e	MarketBoardPlugin/GUI/MarketBoardWindow.cs	627	translate	P1	Total	Total=總計價格#Addon:1953:0	總計價格	
+356042c1e1	MarketBoardPlugin/GUI/MarketBoardWindow.cs	629	translate	P1	Retainer	!Retainer=僱員#Addon:532:0;!Retainer=展示管理僱員#Addon:6984:0;Retainer=僱員名#Addon:1956:0	僱員名	
+1e00eadb10	MarketBoardPlugin/GUI/MarketBoardWindow.cs	642	preserve	-	{0}			
+2160302ffd	MarketBoardPlugin/GUI/MarketBoardWindow.cs	655	preserve	-	C			
+0d71be326b	MarketBoardPlugin/GUI/MarketBoardWindow.cs	659	preserve	-	N0			
+f455f60fa3	MarketBoardPlugin/GUI/MarketBoardWindow.cs	663	preserve	-	{0:			Quantity format {0:##,###}. inventory.py interprets ## in the format as an ImGui ID separator.
+8ae72140d9	MarketBoardPlugin/GUI/MarketBoardWindow.cs	670	preserve	-	C			
+7cedef4fcb	MarketBoardPlugin/GUI/MarketBoardWindow.cs	674	preserve	-	N0			
+1e567fa020	MarketBoardPlugin/GUI/MarketBoardWindow.cs	679	preserve	-	{0} {1}			
+7405036b42	MarketBoardPlugin/GUI/MarketBoardWindow.cs	683	preserve	-	 {0}			
+03c2899e1a	MarketBoardPlugin/GUI/MarketBoardWindow.cs	687	preserve	-	 @ {0}			
+e03e215acb	MarketBoardPlugin/GUI/MarketBoardWindow.cs	692	preserve	-	 {0}			
+a09695b55c	MarketBoardPlugin/GUI/MarketBoardWindow.cs	707	translate	P1	Recent history	History=交易履歷#Addon:1970:0	近期交易履歷	
+43c5cdf962	MarketBoardPlugin/GUI/MarketBoardWindow.cs	710	internal-id	-	recentHistory			
+22407f01b7	MarketBoardPlugin/GUI/MarketBoardWindow.cs	711	internal-id	-	recentHistoryColumns			
+06e38bedb2	MarketBoardPlugin/GUI/MarketBoardWindow.cs	720	translate	P1	HQ	!HQ=優質率#Addon:217:0;HQ=優質#Addon:1955:0	優質	
+44653cd328	MarketBoardPlugin/GUI/MarketBoardWindow.cs	722	translate	P1	Price	Price=單價#Addon:1972:0	單價	
+7a7a5291b8	MarketBoardPlugin/GUI/MarketBoardWindow.cs	724	translate	P1	Qty	Qty.=數量#Addon:1954:0	數量	
+168fe22ff6	MarketBoardPlugin/GUI/MarketBoardWindow.cs	726	translate	P1	Total	Total=總計價格#Addon:1953:0	總計價格	
+7a7924cf4e	MarketBoardPlugin/GUI/MarketBoardWindow.cs	728	translate	P1	Date	Date=交易時間#Addon:1976:0	交易時間	
+c38a81c6be	MarketBoardPlugin/GUI/MarketBoardWindow.cs	730	translate	P1	Buyer	Buyer=購買人#Addon:1975:0	購買人	
+9408c1b58a	MarketBoardPlugin/GUI/MarketBoardWindow.cs	742	preserve	-	{0}			
+c732e3cc10	MarketBoardPlugin/GUI/MarketBoardWindow.cs	752	preserve	-	C			
+6f1c97c1c2	MarketBoardPlugin/GUI/MarketBoardWindow.cs	756	preserve	-	N0			
+956b68ef5d	MarketBoardPlugin/GUI/MarketBoardWindow.cs	760	preserve	-	{0:			Quantity format {0:##,###}. inventory.py interprets ## in the format as an ImGui ID separator.
+9a5e5e3ca1	MarketBoardPlugin/GUI/MarketBoardWindow.cs	764	preserve	-	C			
+8ec4664990	MarketBoardPlugin/GUI/MarketBoardWindow.cs	768	preserve	-	N0			
+6014b81dec	MarketBoardPlugin/GUI/MarketBoardWindow.cs	772	preserve	-	{0:G}			
+297557b79a	MarketBoardPlugin/GUI/MarketBoardWindow.cs	775	preserve	-	{0} {1} {2}			
+956d16e3cf	MarketBoardPlugin/GUI/MarketBoardWindow.cs	788	translate	P1	Charts		圖表	
+6c749a1cca	MarketBoardPlugin/GUI/MarketBoardWindow.cs	797	translate	P1	Price variations (per unit)	Price=單價#Addon:1972:0	價格變動（單價）	
+70706eb381	MarketBoardPlugin/GUI/MarketBoardWindow.cs	800	internal-id	-	##pricePlot			
+36b99e014d	MarketBoardPlugin/GUI/MarketBoardWindow.cs	815	translate	P1	Price	Price=單價#Addon:1972:0	單價	
+64caa6e5fb	MarketBoardPlugin/GUI/MarketBoardWindow.cs	822	translate	P1	Traded volumes		交易量	
+0550da8316	MarketBoardPlugin/GUI/MarketBoardWindow.cs	825	internal-id	-	##qtyPlot			
+fd54bd9d0c	MarketBoardPlugin/GUI/MarketBoardWindow.cs	839	translate	P1	Quantities	Qty.=數量#Addon:1954:0	數量	
+eec14587b5	MarketBoardPlugin/GUI/MarketBoardWindow.cs	861	translate	P1	Data provided by Universalis		資料由 Universalis 提供	
+6ed85fae8b	MarketBoardPlugin/GUI/MarketBoardWindow.cs	863	preserve	-	https://universalis.app			
+fede83de98	MarketBoardPlugin/GUI/MarketBoardWindow.cs	866	preserve	-	/market/{0}			
+caa04171a7	MarketBoardPlugin/GUI/MarketBoardWindow.cs	882	translate	P1	Universalis API seems down		Universalis API 似乎無法使用	
+4fc2cb5ba9	MarketBoardPlugin/GUI/MarketBoardWindow.cs	884	preserve	-	https://status.universalis.app			
+da4b0f1720	MarketBoardPlugin/GUI/MarketBoardWindow.cs	894	translate	P1	Support on Ko-fi	!Support=服務#Addon:1133:0	在 Ko-fi 上贊助	
+cdbe630d81	MarketBoardPlugin/GUI/MarketBoardWindow.cs	902	preserve	-	https://ko-fi.com/fmauneko			
+5f01775653	MarketBoardPlugin/GUI/MarketBoardWindow.cs	963	parser	-	[0-9]+			
+229916227a	MarketBoardPlugin/GUI/MarketBoardWindow.cs	968	parser	-	^[IVX]+$			
+b79c4833f0	MarketBoardPlugin/GUI/MarketBoardWindow.cs	998	parser	-	Tc			
+45d259b52d	MarketBoardPlugin/GUI/MarketBoardWindow.cs	999	parser	-	TcTest			
+a347dc2413	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1008	parser	-	Cross-DC {0}			
+15aa27c25c	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1010	translate	P1	Cross-DC {0}	!Cross=十字快速鍵#Addon:7742:0	跨資料中心 {0}	
+8c8d50b522	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1013	parser	-	Cross-World {0}			
+8f5d88928e	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1015	translate	P1	Cross-World {0}	!Cross=十字快速鍵#Addon:7742:0;World=伺服器#glossary	跨伺服器 {0}	
+884df727c5	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1084	log	-	Error loading category list.			
+baa71c2511	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1109	game-data	-	 {0}			
+606fc1e7d2	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1117	external-schema	-	Japan			
+21b5c59b66	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1118	external-schema	-	North-America	!North=北#Addon:12297:0		Universalis region key.
+33c61b82fa	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1119	external-schema	-	Europe			
+0adb9c9d46	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1120	external-schema	-	Oceania			
+1629b5dde9	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1121	external-schema	-	繁中服			Existing Universalis region key 繁中服. The en field uses Unicode escapes because lint.py rejects CJK in untranslated rows.
+4232eb6fd0	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1126	translate	P1	Cross-DC {0}	!Cross=十字快速鍵#Addon:7742:0	跨資料中心 {0}	wrapped at use: MarketBoardPlugin/GUI/MarketBoardWindow.cs:558,563 (FormatWorldLabel)
+1b750abccc	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1127	translate	P1	Cross-World {0}	!Cross=十字快速鍵#Addon:7742:0;World=伺服器#glossary	跨伺服器 {0}	wrapped at use: MarketBoardPlugin/GUI/MarketBoardWindow.cs:558,563 (FormatWorldLabel)
+c26caf48f4	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1193	log	-	Cancelling previous refresh task.			
+1978990d5b	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1227	log	-	Failed to fetch market data for item {0} from Universalis.			
+5e2e929e3f	MarketBoardPlugin/GUI/MarketBoardWindow.cs	1231	log	-	Inner exception			
 f7ec01244d	MarketBoardPlugin/Helpers/UniversalisClient.cs	45	preserve	-	https://universalis.app/api/v2/			
 9a0e49a7f2	MarketBoardPlugin/Helpers/UniversalisClient.cs	47	external-schema	-	MarketBoardPlugin/{0}			
 1027c8ec00	MarketBoardPlugin/Helpers/UniversalisClient.cs	75	external-schema	-	{0}/{1}?listings={2}&entries={3}			

@@ -555,12 +555,14 @@ namespace MarketBoardPlugin.GUI
         this.titleFontHandle.Pop();
         ImGui.BeginGroup();
         ImGui.SetNextItemWidth(250 * scale);
-        if (ImGui.BeginCombo("##worldCombo", this.selectedWorld > -1 ? this.worldList[this.selectedWorld].Item2 : string.Empty))
+        if (ImGui.BeginCombo("##worldCombo", this.selectedWorld > -1 ? FormatWorldLabel(this.worldList[this.selectedWorld].Item2) : string.Empty))
         {
           foreach (var world in this.worldList)
           {
             var isSelected = this.selectedWorld == this.worldList.IndexOf(world);
-            if (ImGui.Selectable(world.Item2, isSelected))
+            var displayLabel = FormatWorldLabel(world.Item2);
+            var selectableLabel = displayLabel == world.Item2 ? world.Item2 : $"{displayLabel}###{world.Item2}";
+            if (ImGui.Selectable(selectableLabel, isSelected))
             {
               this.selectedWorld = this.worldList.IndexOf(world);
               this.plugin.Config.CrossDataCenter = this.selectedWorld == 0;
@@ -998,6 +1000,22 @@ namespace MarketBoardPlugin.GUI
       }
 
       return false;
+    }
+
+    private static string FormatWorldLabel(string label)
+    {
+      var icon = SeIconChar.CrossWorld.ToChar();
+      if (label == $"Cross-DC {icon}")
+      {
+        return Loc.F("Cross-DC {0}", icon);
+      }
+
+      if (label == $"Cross-World {icon}")
+      {
+        return Loc.F("Cross-World {0}", icon);
+      }
+
+      return label;
     }
 
     /// <summary>

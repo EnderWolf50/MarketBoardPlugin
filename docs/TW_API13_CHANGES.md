@@ -11,6 +11,7 @@
 ## Changes
 
 - Use one percent sign in the Taiwan Traditional Chinese listings heading. Localize the configuration and shopping-list window titles with their original identifiers.
+- Traditional Chinese kept-English decisions and World glossary (2026-12-01): rendered `Cross-DC {0}` as `跨資料中心 {0}` and `Cross-World {0}` as `跨伺服器 {0}` at the world selector combo draw site (`MarketBoardWindow.cs` via `FormatWorldLabel`, keeping stable ImGui IDs and English fallback) and changed the shopping-list `World` column (`MarketBoardShoppingListWindow.cs`) to `伺服器` in `MarketBoardPlugin/Localization/zh-TW.json`.
 - `MarketBoardPlugin/GUI/MarketBoardWindow.cs`: add `IsPublicWorld(World)` so Taiwan Region 8 (`WorldDCGroupType` row `151`, `陸行鳥`) live `Tc*` worlds (`4028` `伊弗利特`, `4029` `迦樓羅`, `4030` `利維坦`, `4031` `鳳凰`, `4032` `奧汀`, `4033` `巴哈姆特`, `4034` `拉姆`, `4035` `泰坦`) are populated despite `World.IsPublic == false` in the Taiwan client's `World` sheet, while still excluding `TcTest1`–`TcTest3` (`4000`–`4002`) and internal test worlds (`4020`–`4024`). Without this, `worldList` omits all individual Taiwan worlds and leaves `selectedWorld = -1` under default config, causing `RefreshMarketData()` to throw `ArgumentOutOfRangeException`. Also map `WorldDCGroupType.Region` `8` to `"繁中服"` (matching Universalis `/api/v2/data-centers`) so Cross-DC requests succeed instead of hitting `https://universalis.app/api/v2//<itemId>` (HTTP 404). Behavior on all non-Taiwan regions is unchanged.
 - `MarketBoardPlugin/Models/Universalis/MarketDataListing.cs` and `MarketBoardPlugin/GUI/MarketBoardWindow.cs`: deserialize Universalis `worldID` onto `MarketDataListing.WorldId` and resolve Cross-DC listing data center names via `GetDcNameFromWorld(uint worldId, string worldName)` (looking up `World` by `RowId` first, falling back to `w.DataCenter.RowId != 0 && w.Name.ExtractText() == worldName`). In the Taiwan `World` sheet, unused row `1160` (`DataCenter = 0`, `Unknown`) shares the name `巴哈姆特` with live Taiwan world `4033` (`DataCenter = 151`, `陸行鳥`), so the upstream name-only lookup displayed `巴哈姆特 @ Unknown`.
 - `AGENTS.md` and `docs/TW_API13_CHANGES.md`: branch invariants and Taiwan API 13 maintenance record.
@@ -56,6 +57,7 @@ Pending in the Taiwan client:
 - With Dalamud language set to `tw`, open `/pmb` and verify the market, settings and shopping list content, charts, context menu, and command help appear in Traditional Chinese. Switch Dalamud to English and verify those strings display in English.
 
 - Pending in game: Open Market Data in tw and check that the listings heading shows 5%. Open the configuration and shopping-list windows and check their titles. Switch to English and reload to verify the upstream heading and titles.
+- Kept-English decisions: with Dalamud language `tw`, check the world selector dropdown shows `跨資料中心` and `跨伺服器`, and the shopping list column header shows `伺服器`; switch to English and verify `Cross-DC`, `Cross-World`, and `World` return.
 
 ## Rebase policy
 

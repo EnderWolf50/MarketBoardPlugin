@@ -12,6 +12,8 @@
   "Charts": "圖表",
   "Class: ": "職業：",
   "Context menu integration": "右鍵選單整合",
+  "Cross-DC {0}": "跨資料中心 {0}",
+  "Cross-World {0}": "跨伺服器 {0}",
   "Current listings (Includes 5%% GST)": "目前的商品列表（含 5% 間接稅）",
   "Data provided by Universalis": "資料由 Universalis 提供",
   "Date": "交易時間",
@@ -60,5 +62,5 @@
   "Universalis API seems down": "Universalis API 似乎無法使用",
   "Watch for hovered item": "追蹤游標指向的道具",
   "Weapons": "武器",
-  "World": "World"
+  "World": "伺服器"
 }
