@@ -64,6 +64,13 @@ namespace MarketBoardPlugin
       return suffix < 0 ? translated : translated + english[suffix..];
     }
 
+    // A label that is also an ImGui ID: English unchanged, the translation keeps the English as its ID.
+    public static string Label(string english)
+    {
+      var translated = T(english);
+      return translated == english ? english : translated + "###" + english;
+    }
+
     public static string F(string englishTemplate, params object[] args) =>
       string.Format(CultureInfo.CurrentCulture, T(englishTemplate), args);
 
